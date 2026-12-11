@@ -3,23 +3,23 @@
     "result": [
       {
         "symbol": "GC=F",
-        "regularMarketPrice": 3725.2,
-        "regularMarketChange": -76.6001,
-        "regularMarketChangePercent": -2.0148
+        "regularMarketPrice": 3676.1001,
+        "regularMarketChange": -125.7,
+        "regularMarketChangePercent": -3.3063
       },
       {
         "symbol": "SI=F",
-        "regularMarketPrice": 43.995,
-        "regularMarketChange": -1.472,
-        "regularMarketChangePercent": -3.2375
+        "regularMarketPrice": 42.85,
+        "regularMarketChange": -2.617,
+        "regularMarketChangePercent": -5.7558
       },
       {
         "symbol": "USDINR=X",
-        "regularMarketPrice": 92.657,
-        "regularMarketChange": 0.1147,
-        "regularMarketChangePercent": 0.1239
+        "regularMarketPrice": 92.7475,
+        "regularMarketChange": 0.2499,
+        "regularMarketChangePercent": 0.2702
       }
     ]
   },
-  "fetchedAt": "2026-12-10T19:56:10Z"
+  "fetchedAt": "2026-12-11T03:42:58Z"
 }
