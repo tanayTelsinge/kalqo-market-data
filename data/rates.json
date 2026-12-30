@@ -2,18 +2,6 @@
   "quoteResponse": {
     "result": [
       {
-        "symbol": "GC=F",
-        "regularMarketPrice": 3548.3999,
-        "regularMarketChange": -15.8,
-        "regularMarketChangePercent": -0.4433
-      },
-      {
-        "symbol": "SI=F",
-        "regularMarketPrice": 40.965,
-        "regularMarketChange": -0.168,
-        "regularMarketChangePercent": -0.4084
-      },
-      {
         "symbol": "USDINR=X",
         "regularMarketPrice": 93.675,
         "regularMarketChange": 0.1751,
@@ -21,5 +9,5 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-30T12:03:04Z"
+  "fetchedAt": "2026-12-30T17:53:15Z"
 }
