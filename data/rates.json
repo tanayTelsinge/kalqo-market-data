@@ -3,11 +3,11 @@
     "result": [
       {
         "symbol": "USDINR=X",
-        "regularMarketPrice": 93.675,
-        "regularMarketChange": 0.1751,
-        "regularMarketChangePercent": 0.1873
+        "regularMarketPrice": 93.46,
+        "regularMarketChange": -0.1125,
+        "regularMarketChangePercent": -0.1202
       }
     ]
   },
-  "fetchedAt": "2026-12-30T17:53:15Z"
+  "fetchedAt": "2026-12-31T12:32:37Z"
 }
